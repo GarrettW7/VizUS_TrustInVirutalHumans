@@ -16,7 +16,7 @@ public class PythonToSpeech : MonoBehaviour
     public string pythonServerUrl = "http://localhost:5005/process";
 
     [TextArea(3, 10)]
-    public string apiKey = "AIzaSyB2A90XzoLtzlGgPPYcSzXZLI715CgihOA";
+    public string apiKey = "";
 
     // Context history
     private List<string> contextMessages = new List<string>();

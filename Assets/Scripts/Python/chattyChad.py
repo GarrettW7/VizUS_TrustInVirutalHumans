@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 # load_dotenv()
 # GROQ_API_KEY = os.getenv('GROQ_API_KEY')
 # client = Groq(api_key=GROQ_API_KEY)
-client = groq.Client(api_key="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")
+client = groq.Client(api_key="") #Add your own key here
 conversation_history = []
 
 def add_to_conversation(role, content):
